@@ -11,6 +11,8 @@ import GetProducts from "../pages/products/GetProducts";
 import ProductDetails from "../pages/products/ProductDetails";
 import Navbar from "../components/common/Navbar";
 import Cart from "../components/ui/Cart";
+import CheckOutAddress from "../pages/checkOut/CheckOutAddress";
+import CheckOutSummary from "../pages/checkOut/CheckOutSummary";
 
 const AppRoutes = () => {
   return (
@@ -25,6 +27,8 @@ const AppRoutes = () => {
         <Route path="/login" element={<Login />} />
         <Route path="/products" element={<GetProducts />} />
         <Route path="/cart" element={<Cart />} />
+        <Route path="/address" element={<CheckOutAddress />} />
+        <Route path="/check-out" element={<CheckOutSummary />} />
         <Route path="/product-detail/:id" element={<ProductDetails />} />
         <Route path="/admin">
           <Route path="products" element={<Products />} />
